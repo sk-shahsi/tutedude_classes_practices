@@ -13,3 +13,4 @@ _name=5
 print("name is {}".format(_name))
 print(f"this number is {_name}")
 print("this number is "+str(d))
+print(a)
